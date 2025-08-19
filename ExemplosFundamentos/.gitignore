@@ -1,0 +1,79 @@
+# Ignore Visual Studio temporary files, build results, and
+# user-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+TestResults/
+out/
+publish/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.mdb
+
+# Visual Studio Code
+.vscode/
+
+# NuGet Packages
+*.nupkg
+.nuget/
+packages/
+*.snupkg
+
+# Entity Framework
+migrations/
+
+# Rider
+.idea/
+
+# Others
+*.vspscc
+*.vssscc
+*.dbmdl
+*.bak
+*.sql
+*.swp
+*.swo
+
+# DotCover
+*.dotCover
+
+# Windows image file caches
+Thumbs.db
+ehthumbs.db
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# User-specific files
+*.rsuser
+*.sln.ide
+
+# Local history for Visual Studio
+.localhistory/
+
+# IIS Express
+/.vs/
+*.vsconfig
+
+# Docker
+docker-compose.*
+*.dockerignore
+
+# Node.js
+node_modules/
+npm-debug.log

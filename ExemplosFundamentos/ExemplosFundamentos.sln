@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36221.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExemploFundamentos.Common", "ExemploFundamentos.Common\ExemploFundamentos.Common.csproj", "{5928E232-E03C-4B99-9F23-7AC450514BC1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ExemploFundamentos", "ExemploFundamentos\ExemploFundamentos.csproj", "{D8DB8FEF-7485-4830-8FE2-32D5742E32D0}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5928E232-E03C-4B99-9F23-7AC450514BC1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5928E232-E03C-4B99-9F23-7AC450514BC1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5928E232-E03C-4B99-9F23-7AC450514BC1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5928E232-E03C-4B99-9F23-7AC450514BC1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D8DB8FEF-7485-4830-8FE2-32D5742E32D0}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D8DB8FEF-7485-4830-8FE2-32D5742E32D0}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D8DB8FEF-7485-4830-8FE2-32D5742E32D0}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D8DB8FEF-7485-4830-8FE2-32D5742E32D0}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {97FC59D9-491A-46D8-BA8F-CD3C143BA29F}
+	EndGlobalSection
+EndGlobal
